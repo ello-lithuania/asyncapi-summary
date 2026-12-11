@@ -1,0 +1,14 @@
+{
+  "name": "asyncapi-summary",
+  "version": "1.0.0",
+  "description": "Turn an AsyncAPI 2.x or 3.x document into a Markdown summary of servers, operations and message fields",
+  "main": "summary.js",
+  "bin": { "asyncapi-summary": "cli.js" },
+  "scripts": { "test": "node --test" },
+  "dependencies": { "js-yaml": "^4.1.0" },
+  "keywords": ["asyncapi", "markdown", "documentation"],
+  "homepage": "https://kokybiskasvetaine.lt/dev/asyncapi-summary/",
+  "repository": "github:ello-lithuania/asyncapi-summary",
+  "author": "Justas",
+  "license": "MIT"
+}

@@ -1,0 +1,15 @@
+{
+  "title": "AsyncAPI Summary",
+  "description": "Turns an AsyncAPI 2.x or 3.x document into a short Markdown summary: servers, operations and message fields. Runs in the browser or from the command line.",
+  "links": {
+    "websiteUrl": "https://kokybiskasvetaine.lt/dev/asyncapi-summary/",
+    "docsUrl": "https://github.com/ello-lithuania/asyncapi-summary#readme",
+    "repoUrl": "https://github.com/ello-lithuania/asyncapi-summary"
+  },
+  "filters": {
+    "language": "JavaScript",
+    "technology": ["Node js"],
+    "categories": ["converter", "documentation-generator", "cli"],
+    "hasCommercial": false
+  }
+}
